@@ -39,5 +39,8 @@ def meervoudig(invoer_lijst) :
     return laag_en_hoog(F)
 lijst_2 = list (meervoudig(F))
 print (lijst_2)
-def combinatie (invoer_lijst_2) :
-    return laag_en_hoog(F)
+def combinatie(invoer_lijst2) :
+    korte_lijst = laag_en_hoog(invoer_lijst2)
+    uitvoer = mijn_functie_2(korte_lijst[0], korte_lijst[1], "+")
+    return uitvoer
+print (combinatie(F))
