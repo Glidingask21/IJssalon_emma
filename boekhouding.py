@@ -6,4 +6,5 @@ inkomsten = {
     "Waterijsjes-totaal" : 750
 }
 
-print(som(inkomsten))
+A = som(inkomsten)
+print (A)
